@@ -1,0 +1,5 @@
+index.html : textes et pages
+style.css : couleurs et mise en page
+script.js : projets, liens GitHub et animations
+images/ : photo.jpg, projet1.jpg à projet4.jpg
+diplomes/ : licence.pdf, bac.pdf
